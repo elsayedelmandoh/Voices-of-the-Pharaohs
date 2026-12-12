@@ -7,6 +7,7 @@
 - [Setup](#setup)
 - [Results](#results)
 - [Contributing](#contributing)
+- [Licence](#licence)
 - [Author](#author)
 
 ## Overview
@@ -63,6 +64,11 @@ Read them with the sample size in mind: 12 clips, so these are not estimates for
 ## Contributing
 
 Run `uv run pytest` before submitting changes. Keep audio, model checkpoints and exported transcripts out of Git.
+
+## Licence
+
+MIT, copyright Elsayed Elmandoh 2026. The full text is in [LICENSE](LICENSE).
+The Whisper checkpoint and the MGB-3 dataset carry their own terms.
 
 ## Author
 

@@ -5,6 +5,7 @@
 - [Overview](#overview)
 - [Key Features](#key-features)
 - [Setup](#setup)
+- [Demo](#demo)
 - [Results](#results)
 - [Contributing](#contributing)
 - [Licence](#licence)
@@ -40,6 +41,16 @@ python scripts/04_make_figure.py --curves finetuned_augmented=checkpoints/tiny-a
 ```
 
 The first run downloads about 920 MB of dataset files plus the model. Audio and checkpoints remain local. See [data preparation](docs/data.md) and the [experiment notes](docs/experiments.md) for split and scoring details.
+
+## Demo
+
+[![The pipeline running in a terminal: one clip transcribed and scored](docs/media/demo-poster.png)](docs/media/demo.mp4)
+
+Twenty seconds of the pipeline running in a terminal: `scripts/05_demo_clip.py` writes one
+23-second clip from a held-out programme to a 16 kHz mono WAV file, transcribes it with
+`openai/whisper-tiny` (Arabic forced, greedy decoding) and prints the reference, the
+hypothesis and the WER and CER for that clip. No narration or captions; the recording
+shows the command and its output as they happen.
 
 ## Results
 

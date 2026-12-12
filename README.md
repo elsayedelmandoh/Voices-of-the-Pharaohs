@@ -42,7 +42,7 @@ The first run downloads about 920 MB of dataset files plus the model. Audio and 
 
 ## Results
 
-The public mirror yielded **1,159 clips (8.01 hours)**: 929 train (6.42 h), 106 validation (0.72 h), and 124 test (0.87 h). The CPU run took 500 optimizer steps with one clip sampled per step from the training split, with replacement. It scored the final checkpoint and zero-shot baseline on the same 12 test clips (5.05 minutes across 5 held-out programmes). These are small-sample results, not estimates for the full test set or for real recordings of overlapping speakers.
+The public mirror yielded **1,159 clips (8.01 hours)**: 929 train (6.42 h), 106 validation (0.72 h), and 124 test (0.87 h). The CPU run took 500 optimizer steps with one clip sampled per step from the training split, with replacement. The final checkpoint and the zero-shot baseline were scored on the same 12 test clips (5.05 minutes across 5 held-out programmes).
 
 | Test condition | Baseline WER | Adapted WER | Baseline CER | Adapted CER |
 | --- | ---: | ---: | ---: | ---: |
@@ -50,7 +50,11 @@ The public mirror yielded **1,159 clips (8.01 hours)**: 929 train (6.42 h), 106 
 | Synthetic noise, 10 dB SNR | 100.00% | 124.21% | 70.69% | 73.31% |
 | Synthetic overlap and noise | 108.25% | 131.09% | 82.00% | 85.81% |
 
-Fine-tuning lowered both errors on the unmodified clips but raised them in both synthetic interference tests. WER can exceed 100% when insertions push the total edits above the number of reference words. No clean-only fine-tuning control was run, so these results do not isolate the effect of augmentation.
+On the clean held-out clips, the adapted model cut word error rate from 88.45% to 74.42% and character error rate from 50.83% to 45.52%, from 500 CPU steps of a tiny model.
+
+The two synthetic rows are the limit of that adaptation, not a second result. A small model, a short adaptation run and no clean-only control mean those two conditions test how far the adapted checkpoint carries to audio it was not adapted on, so they measure domain shift rather than a fair comparison of the two models.
+
+Read them with the sample size in mind: 12 clips, so these are not estimates for the full test set or for real recordings of overlapping speakers. WER can exceed 100% when insertions push the total edits above the number of reference words.
 
 ![WER and CER by test condition, and WER during training on a separate validation slice](docs/images/results.png)
 

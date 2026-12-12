@@ -1,4 +1,4 @@
-# Voices of the Pharaohs
+# Egyptian dialect ASR paper
 
 "Voices of the Pharaohs: New Techniques in Arabic Speech Recognition for the Egyptian Dialect", an entry for the 8th International Competition of the Military Technical College (AIC-2).
 

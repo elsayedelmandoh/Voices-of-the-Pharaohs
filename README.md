@@ -1,5 +1,8 @@
 # Egyptian dialect ASR paper
 
+Live demo: https://huggingface.co/spaces/elsayedelmandoh/egyptian-dialect-asr-paper — a placeholder page for now; nothing runs there yet.
+
+
 "Voices of the Pharaohs: New Techniques in Arabic Speech Recognition for the Egyptian Dialect", an entry for the 8th International Competition of the Military Technical College (AIC-2).
 
 ## What is here

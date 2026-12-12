@@ -1,0 +1,62 @@
+[
+  {
+    "segment_id": "comedy_78_first_12min_part_0",
+    "program": "comedy_78",
+    "duration": "28.032"
+  },
+  {
+    "segment_id": "comedy_78_first_12min_part_10",
+    "program": "comedy_78",
+    "duration": "22.912"
+  },
+  {
+    "segment_id": "comedy_78_first_12min_part_20",
+    "program": "comedy_78",
+    "duration": "28.928"
+  },
+  {
+    "segment_id": "moviesDrama_68_first_12min_part_7",
+    "program": "moviesDrama_68",
+    "duration": "25.984"
+  },
+  {
+    "segment_id": "moviesDrama_68_first_12min_part_17",
+    "program": "moviesDrama_68",
+    "duration": "25.984"
+  },
+  {
+    "segment_id": "science_40_first_12min_part_2",
+    "program": "science_40",
+    "duration": "22.016"
+  },
+  {
+    "segment_id": "science_40_first_12min_part_13",
+    "program": "science_40",
+    "duration": "22.016"
+  },
+  {
+    "segment_id": "science_40_first_12min_part_23",
+    "program": "science_40",
+    "duration": "23.04"
+  },
+  {
+    "segment_id": "familyKids_57_first_12min_part_5",
+    "program": "familyKids_57",
+    "duration": "27.008"
+  },
+  {
+    "segment_id": "familyKids_57_first_12min_part_16",
+    "program": "familyKids_57",
+    "duration": "22.016"
+  },
+  {
+    "segment_id": "familyKids_57_first_12min_part_26",
+    "program": "familyKids_57",
+    "duration": "25.984"
+  },
+  {
+    "segment_id": "moviesDrama_63_first_12min_part_9",
+    "program": "moviesDrama_63",
+    "duration": "29.056"
+  }
+]

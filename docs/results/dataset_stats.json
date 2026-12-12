@@ -1,0 +1,19 @@
+{
+  "dataset": "MightyStudent/Egyptian-ASR-MGB-3",
+  "segments": 1159,
+  "hours": 8.01,
+  "programs": 45,
+  "train_segments": 929,
+  "train_hours": 6.42,
+  "train_programs": 36,
+  "dev_segments": 106,
+  "dev_hours": 0.72,
+  "dev_programs": 4,
+  "eval_segments": 124,
+  "eval_hours": 0.87,
+  "eval_programs": 5,
+  "mean_duration_s": 24.88,
+  "eval_fraction": 0.12,
+  "dev_fraction": 0.09,
+  "split_seed": 13
+}

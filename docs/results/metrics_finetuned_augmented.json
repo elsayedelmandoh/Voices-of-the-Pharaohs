@@ -1,0 +1,79 @@
+{
+  "tag": "finetuned_augmented",
+  "model": "checkpoints/tiny-augmented",
+  "segments": 12,
+  "conditions": {
+    "clean": {
+      "wer": 0.744154,
+      "cer": 0.455239,
+      "wer_counts": {
+        "substitutions": 372,
+        "deletions": 144,
+        "insertions": 25,
+        "correct": 211,
+        "reference_length": 727,
+        "errors": 541,
+        "rate": 0.744154
+      },
+      "cer_counts": {
+        "substitutions": 619,
+        "deletions": 615,
+        "insertions": 139,
+        "correct": 1782,
+        "reference_length": 3016,
+        "errors": 1373,
+        "rate": 0.455239
+      },
+      "wer_unified_letters": 0.740028,
+      "cer_unified_letters": 0.442971
+    },
+    "noisy": {
+      "wer": 1.242091,
+      "cer": 0.73309,
+      "wer_counts": {
+        "substitutions": 509,
+        "deletions": 128,
+        "insertions": 266,
+        "correct": 90,
+        "reference_length": 727,
+        "errors": 903,
+        "rate": 1.242091
+      },
+      "cer_counts": {
+        "substitutions": 1140,
+        "deletions": 717,
+        "insertions": 354,
+        "correct": 1159,
+        "reference_length": 3016,
+        "errors": 2211,
+        "rate": 0.73309
+      },
+      "wer_unified_letters": 1.240715,
+      "cer_unified_letters": 0.71187
+    },
+    "overlap_noisy": {
+      "wer": 1.310867,
+      "cer": 0.85809,
+      "wer_counts": {
+        "substitutions": 492,
+        "deletions": 211,
+        "insertions": 250,
+        "correct": 24,
+        "reference_length": 727,
+        "errors": 953,
+        "rate": 1.310867
+      },
+      "cer_counts": {
+        "substitutions": 1398,
+        "deletions": 960,
+        "insertions": 230,
+        "correct": 658,
+        "reference_length": 3016,
+        "errors": 2588,
+        "rate": 0.85809
+      },
+      "wer_unified_letters": 1.310867,
+      "cer_unified_letters": 0.84317
+    }
+  }
+}

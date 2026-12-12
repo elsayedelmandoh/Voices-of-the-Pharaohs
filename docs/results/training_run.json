@@ -1,0 +1,12 @@
+{
+  "model_name": "openai/whisper-tiny",
+  "output_dir": "checkpoints/tiny-augmented",
+  "train_segments": 929,
+  "dev_segments": 106,
+  "steps": 500,
+  "learning_rate": 0.0001,
+  "augmentation": true,
+  "seed": 7,
+  "final_train_loss": 1.5991,
+  "last_logged_dev_wer_at_step_375": 0.844156
+}

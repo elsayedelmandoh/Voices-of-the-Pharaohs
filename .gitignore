@@ -1,0 +1,8 @@
+# Corpus, checkpoints and run logs stay out of the repository.
+data/
+checkpoints/
+logs/
+*.pt
+*.pyc
+__pycache__/
+.ipynb_checkpoints/

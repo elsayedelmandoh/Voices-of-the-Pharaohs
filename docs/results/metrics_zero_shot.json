@@ -1,0 +1,79 @@
+{
+  "tag": "zero_shot",
+  "model": "openai/whisper-tiny",
+  "segments": 12,
+  "conditions": {
+    "clean": {
+      "wer": 0.884457,
+      "cer": 0.508289,
+      "wer_counts": {
+        "substitutions": 427,
+        "deletions": 195,
+        "insertions": 21,
+        "correct": 105,
+        "reference_length": 727,
+        "errors": 643,
+        "rate": 0.884457
+      },
+      "cer_counts": {
+        "substitutions": 665,
+        "deletions": 743,
+        "insertions": 125,
+        "correct": 1608,
+        "reference_length": 3016,
+        "errors": 1533,
+        "rate": 0.508289
+      },
+      "wer_unified_letters": 0.878955,
+      "cer_unified_letters": 0.494363
+    },
+    "noisy": {
+      "wer": 1.0,
+      "cer": 0.706897,
+      "wer_counts": {
+        "substitutions": 475,
+        "deletions": 220,
+        "insertions": 32,
+        "correct": 32,
+        "reference_length": 727,
+        "errors": 727,
+        "rate": 1.0
+      },
+      "cer_counts": {
+        "substitutions": 1189,
+        "deletions": 863,
+        "insertions": 80,
+        "correct": 964,
+        "reference_length": 3016,
+        "errors": 2132,
+        "rate": 0.706897
+      },
+      "wer_unified_letters": 0.997249,
+      "cer_unified_letters": 0.689324
+    },
+    "overlap_noisy": {
+      "wer": 1.082531,
+      "cer": 0.81996,
+      "wer_counts": {
+        "substitutions": 465,
+        "deletions": 252,
+        "insertions": 70,
+        "correct": 10,
+        "reference_length": 727,
+        "errors": 787,
+        "rate": 1.082531
+      },
+      "cer_counts": {
+        "substitutions": 1505,
+        "deletions": 816,
+        "insertions": 152,
+        "correct": 695,
+        "reference_length": 3016,
+        "errors": 2473,
+        "rate": 0.81996
+      },
+      "wer_unified_letters": 1.082531,
+      "cer_unified_letters": 0.796419
+    }
+  }
+}

@@ -6,11 +6,11 @@
 
 | Path | What it is |
 | --- | --- |
-| `ICMTC 2024 _ AIC.pdf` | The competition paper |
-| `info.pdf` | The supporting information |
-| `notebook.ipynb` | The abstract, as a notebook |
+| `ICMTC 2024 _ AIC.pdf` | The competition's team proposal form, as issued and blank |
+| `info.pdf` | The competition's rules and format document for AIC-2 |
+| `notebook.ipynb` | The project abstract, as a notebook: the title and one markdown cell |
 
-The notebook carries the abstract and nothing else, so the work itself is in the two PDFs: the project targets Arabic speech recognition for the Egyptian dialect and the techniques the entry proposed for it.
+What the repository holds is the entry's abstract and the competition's own paperwork. The abstract says the entry would use Transformer models, SpeechT5 and MMS, with PyDub and SpeechRecognition, over a curated set of more than 100 hours of Egyptian Arabic speech, with noise modelling, data augmentation and multi-speaker diarization, scored on Word Error Rate and Diarization Error Rate. There is no code, no dataset and no result in this repository, so the abstract is a plan and not a report.
 
 ## Author
 
